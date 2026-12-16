@@ -2,7 +2,7 @@
 
 **Live site:** [adnan-khan-or.github.io](https://adnan-khan-or.github.io) · **CV:** [Adnan-Khan-CV.pdf](Adnan-Khan-CV.pdf)
 
-I am a master's student in Operations Research and Risk Analytics at CentraleSupélec, Université Paris-Saclay, with a bachelor's in Industrial and Production Engineering. I build optimisation models for decisions under uncertainty, from two-stage stochastic programmes with CVaR to routing, maintenance and capacity planning, in Python with Gurobi, HiGHS and Pyomo. This repository holds my portfolio site and the reports and notebooks behind it.
+I am a recent graduate of the master's in Operations Research and Risk Analytics at CentraleSupélec, with a bachelor's in Industrial and Production Engineering. I build optimisation models for decisions under uncertainty, from two-stage stochastic programmes with CVaR to routing, maintenance and capacity planning, in Python with Gurobi and Pyomo. This repository holds my portfolio site and the reports and notebooks behind it.
 
 ## Pages
 
@@ -25,11 +25,10 @@ I am a master's student in Operations Research and Risk Analytics at CentraleSup
 
 | Project | Files |
 |---|---|
-| Food bank inventory | [Submission.ipynb](Submission.ipynb), [Description.pdf](Description.pdf) |
+| Food bank inventory | [Submission.ipynb](Submission.ipynb) |
 | Power generation planning | [SO-P1-Adnan-Khan-executed.ipynb](SO-P1-Adnan-Khan-executed.ipynb) |
-| Machine replacement | [SO-P2-Solution.ipynb](SO-P2-Solution.ipynb), [SO_mini project 2.pdf](SO_mini%20project%202.pdf) |
+| Machine replacement | [SO-P2-Solution.ipynb](SO-P2-Solution.ipynb) |
 | Offshore wind maintenance | [ReportOCD.pdf](ReportOCD.pdf) |
-| Energy efficiency prediction | [energy_efficiency.ipynb](energy_efficiency.ipynb), [daml_rapport.docx](daml_rapport.docx) |
 | Risk analytics | [RiskAnalytics_Project (1).ipynb](RiskAnalytics_Project%20(1).ipynb) |
 
 Other course reports and notebooks are in the root folder as well.
